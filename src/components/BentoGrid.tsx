@@ -3,6 +3,7 @@
 import { motion } from "framer-motion";
 import { Car, Code2, ExternalLink, Globe, Shield, Zap, Dumbbell } from "lucide-react";
 import type { LucideIcon } from "lucide-react";
+import Link from "next/link";
 
 interface Project {
   id: number;
@@ -214,15 +215,13 @@ export function BentoGrid() {
                       </a>
                     )}
                     {project.demo && (
-                      <a
+                      <Link
                         href={project.demo}
-                        target="_blank"
-                        rel="noopener noreferrer"
                         className="flex items-center gap-1.5 text-xs font-mono text-[#64748b] hover:text-white transition-colors duration-200"
                       >
                         <ExternalLink className="w-3.5 h-3.5" />
                         Demo
-                      </a>
+                      </Link>
                     )}
                   </div>
                 </div>

@@ -2,6 +2,7 @@
 
 import { motion } from "framer-motion";
 import { Clock, ExternalLink, MapPin, Phone, ShieldCheck } from "lucide-react";
+import Link from "next/link";
 
 const horarios = [
   { dia: "Lunes – Viernes", hora: "5:00am – 11:00pm" },
@@ -117,24 +118,24 @@ export function GymFooter() {
             <p className="text-sm" style={{ color: "#64748b" }}>
               Este sitio fue construido con prácticas de seguridad aplicadas: headers CSP, HTTPS forzado, sin
               datos sensibles en cliente y código auditado. Desarrollado por{" "}
-              <a
+              <Link
                 href="/"
                 className="font-mono font-bold transition-colors duration-200 hover:text-white"
                 style={{ color: "#22d3ee" }}
               >
                 ERICK OMG
-              </a>{" "}
+              </Link>{" "}
               — Ingeniería de Software & Ciberseguridad.
             </p>
           </div>
-          <a
+          <Link
             href="/"
             className="flex-shrink-0 flex items-center gap-1.5 font-mono text-xs transition-colors duration-200 hover:text-white"
             style={{ color: "#22d3ee" }}
           >
             Ver portafolio
             <ExternalLink className="w-3 h-3" />
-          </a>
+          </Link>
         </motion.div>
 
         {/* Bottom bar */}
@@ -147,9 +148,9 @@ export function GymFooter() {
           </p>
           <p className="font-mono text-xs" style={{ color: "#374151" }}>
             Diseñado & desarrollado por{" "}
-            <a href="/" className="hover:text-white transition-colors" style={{ color: "#4a5568" }}>
+            <Link href="/" className="hover:text-white transition-colors" style={{ color: "#4a5568" }}>
               ERICK OMG
-            </a>
+            </Link>
           </p>
         </div>
       </div>

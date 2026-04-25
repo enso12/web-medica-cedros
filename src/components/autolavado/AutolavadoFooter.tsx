@@ -2,6 +2,7 @@
 
 import { motion } from "framer-motion";
 import { ExternalLink, ShieldCheck } from "lucide-react";
+import Link from "next/link";
 
 export function AutolavadoFooter() {
   const year = new Date().getFullYear();
@@ -128,24 +129,24 @@ export function AutolavadoFooter() {
                 security-check.json
               </a>{" "}
               disponible. Desarrollado por{" "}
-              <a
+              <Link
                 href="/"
                 className="font-mono font-bold transition-colors hover:text-white"
                 style={{ color: "#22d3ee" }}
               >
                 ERICK OMG
-              </a>{" "}
+              </Link>{" "}
               — Ingeniería de Software & Ciberseguridad.
             </p>
           </div>
-          <a
+          <Link
             href="/"
             className="flex-shrink-0 flex items-center gap-1.5 font-mono text-xs transition-colors hover:text-white"
             style={{ color: "#22d3ee" }}
           >
             Portafolio
             <ExternalLink className="w-3 h-3" />
-          </a>
+          </Link>
         </motion.div>
 
         {/* Bottom bar */}
@@ -158,9 +159,9 @@ export function AutolavadoFooter() {
           </p>
           <p className="font-mono text-xs" style={{ color: "#1e293b" }}>
             Diseñado & desarrollado por{" "}
-            <a href="/" className="hover:text-white transition-colors" style={{ color: "#334155" }}>
+            <Link href="/" className="hover:text-white transition-colors" style={{ color: "#334155" }}>
               ERICK OMG
-            </a>
+            </Link>
           </p>
         </div>
       </div>
