@@ -5,7 +5,7 @@ import { Code2, Mail, Briefcase } from "lucide-react";
 const socials = [
   {
     label: "GitHub",
-    href: "https://github.com/erick-omg",
+    href: "https://github.com/enso12",
     icon: Code2,
   },
   {
