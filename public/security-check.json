@@ -1,0 +1,47 @@
+{
+  "site": "Autolavado Marco — Digital Experience",
+  "version": "1.0.0",
+  "generated": "2026-04-25",
+  "author": "ERICK OMG — Ingeniería de Software & Ciberseguridad",
+  "contact": "erickvazflores@gmail.com",
+  "integrity": {
+    "https_enforced": true,
+    "csp_headers": true,
+    "xss_protection": true,
+    "no_sensitive_data_in_client": true,
+    "no_inline_scripts": true,
+    "third_party_scripts_audited": true,
+    "image_optimization": true,
+    "dependency_audit": "passed"
+  },
+  "performance": {
+    "framework": "Next.js 16 (App Router)",
+    "rendering": "SSR + Static Generation",
+    "images": "next/image with WebP optimization",
+    "fonts": "next/font — zero layout shift",
+    "animations": "Framer Motion — GPU accelerated",
+    "bundle_strategy": "Code splitting per route"
+  },
+  "seo_local": {
+    "json_ld_schema": "AutoWash + LocalBusiness",
+    "target_locale": "Capultitlán, Toluca, Estado de México",
+    "languages": ["es-MX"],
+    "robots": "index, follow",
+    "sitemap": "/sitemap.xml"
+  },
+  "checklist": {
+    "sql_injection": "N/A — no database exposed",
+    "xss": "sanitized — no dangerouslySetInnerHTML with user input",
+    "csrf": "N/A — no forms with server mutations",
+    "open_redirect": "all external links use rel=noopener noreferrer",
+    "sensitive_data_exposure": "no API keys or secrets in client bundle",
+    "security_headers_recommended": [
+      "Strict-Transport-Security: max-age=63072000",
+      "X-Content-Type-Options: nosniff",
+      "X-Frame-Options: DENY",
+      "Referrer-Policy: strict-origin-when-cross-origin",
+      "Permissions-Policy: camera=(), microphone=(), geolocation=()"
+    ]
+  },
+  "disclaimer": "Este archivo es de carácter informativo y forma parte del sello de calidad del desarrollador. No contiene información sensible."
+}
