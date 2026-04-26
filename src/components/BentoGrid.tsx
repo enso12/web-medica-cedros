@@ -1,7 +1,7 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { Car, Code2, Coffee, Cross, ExternalLink, Globe, Shield, Zap, Dumbbell } from "lucide-react";
+import { Car, Code2, Coffee, Cross, ExternalLink, Globe, Shield, UtensilsCrossed, Zap, Dumbbell } from "lucide-react";
 import type { LucideIcon } from "lucide-react";
 import Link from "next/link";
 
@@ -19,8 +19,35 @@ interface Project {
 }
 
 const projects: Project[] = [
+  // ── Newest client sites first ──────────────────────────────────────────────
   {
     id: 1,
+    title: "El Búho Restaurante",
+    description:
+      "Plataforma gastronómica enfocada en la calidez local y UX de menú interactivo. Desayunos tradicionales en Capultitlán, Toluca.",
+    tags: ["Next.js", "Tailwind", "Local SEO"],
+    icon: UtensilsCrossed,
+    accent: "#b5451b",
+    github: "https://github.com/enso12/web-el-buho-capultitlan",
+    demo: "/buho",
+    status: "Live",
+    colSpan: "col-span-1 md:col-span-2",
+  },
+  {
+    id: 2,
+    title: "Clínica Dental Metepec",
+    description:
+      "Plataforma para sector salud con enfoque en protección de datos de pacientes y UX optimizada para agendado de citas.",
+    tags: ["Next.js", "Framer Motion", "Clinical-Tech UX", "LFPDPPP"],
+    icon: Cross,
+    accent: "#1565C0",
+    github: "https://github.com/enso12/web-dental-metepec",
+    demo: "/dental",
+    status: "Live",
+    colSpan: "col-span-1",
+  },
+  {
+    id: 3,
     title: "Papillon Bistro & Crepas",
     description:
       "Rediseño digital para una marca gastronómica con 15+ años de tradición. Optimización de conversión y menú interactivo.",
@@ -30,36 +57,37 @@ const projects: Project[] = [
     github: "https://github.com/enso12/web-papillon-toluca",
     demo: "/papillon",
     status: "Live",
-    colSpan: "col-span-1 md:col-span-2",
+    colSpan: "col-span-1 md:col-span-3",
   },
   {
-    id: 2,
-    title: "Supercharged Fitness Center",
-    description:
-      "Landing page completa para gym local en Toluca. Hero con efectos neón, bento de servicios, testimonios, pricing, JSON-LD para SEO local y auditoría de seguridad como sello de autor.",
-    tags: ["Next.js", "Framer Motion", "SEO Local", "Ingeniería & Seguridad"],
-    icon: Dumbbell,
-    accent: "#a3e635",
-    github: "https://github.com/enso12/portfolio-erick-omg",
-    demo: "/supercharged",
-    status: "Live",
-    colSpan: "col-span-1",
-  },
-  {
-    id: 3,
+    id: 4,
     title: "Autolavado Marco — Digital Experience",
     description:
-      "Plataforma de servicios automotrices con optimización de carga y SEO local. Detailing UX, FAQ con accordion, mapa embebido, JSON-LD AutoWash y archivo security-check.json.",
+      "Plataforma de servicios automotrices con optimización de carga y SEO local. Detailing UX, FAQ con accordion, mapa embebido, JSON-LD AutoWash.",
     tags: ["Next.js", "Tailwind", "Detailing UX", "SEO Local"],
     icon: Car,
     accent: "#38bdf8",
     github: "https://github.com/enso12/portfolio-erick-omg",
     demo: "/autolavado",
     status: "Live",
-    colSpan: "col-span-1 md:col-span-3",
+    colSpan: "col-span-1",
   },
   {
-    id: 4,
+    id: 5,
+    title: "Supercharged Fitness Center",
+    description:
+      "Landing page completa para gym local en Toluca. Hero con efectos neón, bento de servicios, testimonios, pricing y JSON-LD para SEO local.",
+    tags: ["Next.js", "Framer Motion", "SEO Local", "Ingeniería & Seguridad"],
+    icon: Dumbbell,
+    accent: "#a3e635",
+    github: "https://github.com/enso12/portfolio-erick-omg",
+    demo: "/supercharged",
+    status: "Live",
+    colSpan: "col-span-1 md:col-span-2",
+  },
+  // ── Personal / technical projects ─────────────────────────────────────────
+  {
+    id: 6,
     title: "Proyecto de Automatización",
     description:
       "Scripts de automatización para flujos de trabajo técnicos. Integración con APIs externas y manejo de tareas recurrentes con Python y Bash.",
@@ -72,7 +100,7 @@ const projects: Project[] = [
     colSpan: "col-span-1",
   },
   {
-    id: 5,
+    id: 7,
     title: "Script de Seguridad",
     description:
       "Herramienta de análisis para auditorías básicas de red en entornos de laboratorio. Reconocimiento pasivo y generación de reportes de superficie de ataque.",
@@ -83,19 +111,6 @@ const projects: Project[] = [
     demo: null,
     status: "Research",
     colSpan: "col-span-1 md:col-span-2",
-  },
-  {
-    id: 6,
-    title: "Clínica Dental Metepec",
-    description:
-      "Plataforma para sector salud con enfoque en protección de datos de pacientes y UX optimizada para agendado de citas.",
-    tags: ["Next.js", "Framer Motion", "Clinical-Tech UX", "LFPDPPP"],
-    icon: Cross,
-    accent: "#1565C0",
-    github: "https://github.com/enso12/web-dental-metepec",
-    demo: "/dental",
-    status: "Live",
-    colSpan: "col-span-1",
   },
 ];
 
