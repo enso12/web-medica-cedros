@@ -2,6 +2,10 @@
 
 import { motion } from "framer-motion";
 import { ArrowDown, MapPin } from "lucide-react";
+import { useEffect, useState } from "react";
+
+const TYPEWRITER_TEXT = "Ingeniería de Software  |  Especialista en Transformación Digital";
+const TYPEWRITER_DELAY_MS = 42;
 
 const fadeUp = {
   hidden: { opacity: 0, y: 28 },
@@ -17,6 +21,26 @@ const fadeUp = {
 };
 
 export function Hero() {
+  const [displayed, setDisplayed] = useState("");
+  const [done, setDone] = useState(false);
+
+  useEffect(() => {
+    // Start after entry animations settle
+    const startDelay = setTimeout(() => {
+      let i = 0;
+      const interval = setInterval(() => {
+        i++;
+        setDisplayed(TYPEWRITER_TEXT.slice(0, i));
+        if (i >= TYPEWRITER_TEXT.length) {
+          clearInterval(interval);
+          setDone(true);
+        }
+      }, TYPEWRITER_DELAY_MS);
+      return () => clearInterval(interval);
+    }, 900);
+    return () => clearTimeout(startDelay);
+  }, []);
+
   return (
     <section className="relative min-h-screen flex items-center justify-center overflow-hidden">
       {/* Subtle grid background */}
@@ -78,16 +102,46 @@ export function Hero() {
           <span style={{ WebkitTextFillColor: "#22d3ee" }}>.</span>
         </motion.h1>
 
-        {/* Handle */}
-        <motion.p
+        {/* Typewriter subtitle */}
+        <motion.div
           custom={2}
           variants={fadeUp}
           initial="hidden"
           animate="visible"
-          className="font-mono text-[#22d3ee] text-sm md:text-base tracking-[0.35em] uppercase mb-5"
+          className="mb-5 flex items-center justify-center"
+          aria-label={TYPEWRITER_TEXT}
         >
-          erick_omg
-        </motion.p>
+          <span className="font-mono text-sm md:text-base tracking-[0.12em]" style={{ color: "#64748b" }}>
+            {/* Colour-split on the pipe separator */}
+            {(() => {
+              const pipe = displayed.indexOf("|");
+              if (pipe === -1) {
+                return <span className="text-white">{displayed}</span>;
+              }
+              const before = displayed.slice(0, pipe);
+              const after  = displayed.slice(pipe + 1);
+              return (
+                <>
+                  <span className="text-white">{before}</span>
+                  <span style={{ color: "#22d3ee" }}>|</span>
+                  <span style={{ color: "#a855f7" }}>{after}</span>
+                </>
+              );
+            })()}
+            {/* Blinking block cursor */}
+            <span
+              className="inline-block w-[2px] h-[1em] ml-[2px] align-middle"
+              style={{
+                background: "#22d3ee",
+                animation: done ? "blink 1s step-end infinite" : "none",
+                opacity: done ? undefined : 1,
+              }}
+            />
+          </span>
+          <style>{`
+            @keyframes blink { 0%,100%{opacity:1} 50%{opacity:0} }
+          `}</style>
+        </motion.div>
 
         {/* Role description */}
         <motion.p
