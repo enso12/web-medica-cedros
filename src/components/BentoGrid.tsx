@@ -1,7 +1,7 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { Car, Code2, ExternalLink, Globe, Shield, Zap, Dumbbell } from "lucide-react";
+import { Car, Code2, Coffee, ExternalLink, Globe, Shield, Zap, Dumbbell } from "lucide-react";
 import type { LucideIcon } from "lucide-react";
 import Link from "next/link";
 
@@ -81,6 +81,19 @@ const projects: Project[] = [
     accent: "#38bdf8",
     github: "https://github.com/enso12/portfolio-erick-omg",
     demo: "/autolavado",
+    status: "Live",
+    colSpan: "col-span-1",
+  },
+  {
+    id: 6,
+    title: "Papillon Bistro & Crepas",
+    description:
+      "Rediseño digital para una marca gastronómica con 15+ años de tradición. Optimización de conversión y menú interactivo.",
+    tags: ["Next.js", "Framer Motion", "French-Bistro UX", "SEO Local"],
+    icon: Coffee,
+    accent: "#b8955a",
+    github: "https://github.com/enso12/web-papillon-toluca",
+    demo: "/papillon",
     status: "Live",
     colSpan: "col-span-1 md:col-span-2",
   },
