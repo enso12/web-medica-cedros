@@ -1,7 +1,7 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { Car, Code2, Coffee, ExternalLink, Globe, Shield, Zap, Dumbbell } from "lucide-react";
+import { Car, Code2, Coffee, Cross, ExternalLink, Globe, Shield, Zap, Dumbbell } from "lucide-react";
 import type { LucideIcon } from "lucide-react";
 import Link from "next/link";
 
@@ -86,15 +86,15 @@ const projects: Project[] = [
   },
   {
     id: 6,
-    title: "Web de Negocio Local",
+    title: "Clínica Dental Metepec",
     description:
-      "Landing page moderna para negocio local. Diseño responsive, formulario de contacto funcional, SEO optimizado y métricas de conversión. Entregada con deploy en Vercel.",
-    tags: ["Next.js", "Tailwind CSS", "TypeScript"],
-    icon: Globe,
-    accent: "#22d3ee",
-    github: "https://github.com/enso12",
-    demo: null,
-    status: "Template",
+      "Plataforma para sector salud con enfoque en protección de datos de pacientes y UX optimizada para agendado de citas.",
+    tags: ["Next.js", "Framer Motion", "Clinical-Tech UX", "LFPDPPP"],
+    icon: Cross,
+    accent: "#1565C0",
+    github: "https://github.com/enso12/web-dental-metepec",
+    demo: "/dental",
+    status: "Live",
     colSpan: "col-span-1",
   },
 ];
