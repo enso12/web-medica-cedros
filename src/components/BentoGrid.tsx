@@ -1,7 +1,7 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { Car, Code2, Coffee, Cross, ExternalLink, Globe, Shield, UtensilsCrossed, Zap, Dumbbell } from "lucide-react";
+import { Activity, Car, Code2, Coffee, Cross, ExternalLink, Globe, Shield, UtensilsCrossed, Zap, Dumbbell } from "lucide-react";
 import type { LucideIcon } from "lucide-react";
 import Link from "next/link";
 
@@ -22,6 +22,19 @@ const projects: Project[] = [
   // ── Newest client sites first ──────────────────────────────────────────────
   {
     id: 1,
+    title: "Médica Los Cedros — Salud Digital",
+    description:
+      "Landing page informativa para sector salud optimizada para SEO local y conversión rápida. Urgencias 24h, especialidades médicas y protección de datos de pacientes.",
+    tags: ["Next.js", "Mobile-First", "SEO Local", "Salud"],
+    icon: Activity,
+    accent: "#0369a1",
+    github: "https://github.com/enso12/web-medica-cedros",
+    demo: "/cedros",
+    status: "Live",
+    colSpan: "col-span-1",
+  },
+  {
+    id: 2,
     title: "El Búho Restaurante",
     description:
       "Plataforma gastronómica enfocada en la calidez local y UX de menú interactivo. Desayunos tradicionales en Capultitlán, Toluca.",
